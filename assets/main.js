@@ -7,7 +7,7 @@
   var NS = "http://www.w3.org/2000/svg";
   var REDUCE = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var ZH = (document.documentElement.lang || "").indexOf("zh") === 0;
-  var ZH_NAMES = { "Asia": "亚洲", "North America": "北美洲", "Mainland China": "中国内地", "Macau": "澳门", "Taiwan": "台湾",
+  var ZH_NAMES = { "Asia": "亚洲", "North America": "北美洲", "Mainland China": "中国内地", "Hong Kong": "香港", "Macau": "澳门", "Taiwan": "台湾",
     "Japan": "日本", "South Korea": "韩国", "Thailand": "泰国", "Philippines": "菲律宾", "Malaysia": "马来西亚", "Brunei": "文莱", "United States": "美国" };
   var tr = function (t) { return ZH ? (ZH_NAMES[t] || t) : t; };
   var L = function (en, zh) { return ZH ? zh : en; };
