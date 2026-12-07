@@ -228,7 +228,7 @@
       var t = "<table><thead><tr><th scope=\"col\"><span class=\"sr\"></span></th>";
       asc.forEach(function (y) { t += '<th scope="col">' + y + "</th>"; });
       t += "</tr></thead><tbody>";
-      [["first", L("First author", "第一作者")], ["co", L("Co-author", "合作作者")]].forEach(function (r) {
+      [["first", L("First / corresponding author", "第一作者/通讯作者")], ["co", L("Co-author", "合作作者")]].forEach(function (r) {
         t += '<tr><th scope="row">' + r[1] + "</th>";
         asc.forEach(function (y) {
           t += "<td>";
@@ -353,7 +353,7 @@
       var b = el("g", { class: "buoy " + qClass(p), tabindex: "0", role: "button", "data-id": p.id,
         "data-role": p.role, "data-q": qClass(p), "data-ai": p.ai ? "1" : "0",
         "data-quad": (p.pos[1] >= 0 ? "n" : "s") + (p.pos[0] < 0 ? "w" : "e"), "data-x": bx, "data-y": by, "data-r": rr,
-        "aria-label": p.title + ". " + journalName(p) + ", " + p.year + ". " + placeOf(p) + (big ? ". First-authored." : ".") }, buoyLayer);
+        "aria-label": p.title + ". " + journalName(p) + ", " + p.year + ". " + placeOf(p) + (big ? ". First or corresponding author." : ".") }, buoyLayer);
       el("circle", { cx: bx, cy: by, r: rr + 7, class: "ring" }, b);
       if (p.ai) el("circle", { cx: bx, cy: by, r: rr + 4, class: "halo" }, b);
       el("line", { x1: bx, y1: by - rr, x2: bx, y2: by - rr - 7, stroke: "currentColor", "stroke-width": 1.6, style: "color:var(--ink)" }, b);
@@ -446,7 +446,7 @@
       if (!p || !card) return;
       $$(".buoy").forEach(function (b) { b.classList.toggle("active", b.dataset.id === id); });
       card.innerHTML =
-        '<p class="sea-label" style="margin:0 0 6px">' + placeOf(p) + "<br>" + p.year + (p.role === "first" ? L(" · first author", " · 第一作者") : "") + "</p>" +
+        '<p class="sea-label" style="margin:0 0 6px">' + placeOf(p) + "<br>" + p.year + (p.role === "first" ? L(" · first / corresponding author", " · 第一作者/通讯作者") : "") + "</p>" +
         entryHTML(p, false) +
         '<div class="tags">' + tagsHTML(p) + "</div>" +
         '<p style="margin:14px 0 0;font-size:.9rem"><a href="#pub-' + p.id + '" data-jump="' + p.id + '">' + L("Show in the list", "在列表中查看") + "</a></p>";
