@@ -45,10 +45,18 @@ window.SITE = {
     se: "Learning beyond the classroom"
   },
   /* the generative-AI current flows through these points, in order */
-  current: [[-0.95, -0.42], [-0.55, -0.3], [-0.33, -0.55], [-0.05, -0.38], [0.5, -0.4], [0.82, -0.28], [0.92, 0.12], [0.62, 0.38], [0.26, 0.55], [-0.05, 0.78]],
+  current: [[-0.95, -0.38], [-0.55, -0.3], [-0.45, -0.72], [-0.33, -0.55], [-0.05, -0.38], [0.5, -0.4], [0.82, -0.28], [0.92, 0.12], [0.62, 0.42], [0.26, 0.55], [-0.35, 0.5], [-0.5, 0.86]],
 
   /* role: "first" = first-authored (drawn as a larger buoy) */
   pubs: [
+    { id: "ijalrural", year: 2026, j: "IJAL", pos: [-0.35, 0.5], ai: true, role: "first",
+      authors: "<b>Sun, L.</b>*, Wang, C., Duan, D., &amp; Lee, J. S.",
+      title: "Beyond the rural AI divide: An ecological account of Chinese EFL teacher agency in GenAI integration",
+      details: "Early View", doi: "10.1111/ijal.70457" },
+    { id: "sysfriction", year: 2026, j: "SYS", pos: [-0.45, -0.72], ai: true, role: "co",
+      authors: "Fei, X.*, Xia, Y., Yang, P., Huang, W., Tan, L., &amp; <b>Sun, L.</b>",
+      title: "Less convenience, more agency: A randomised trial of productive friction in GenAI-assisted writing",
+      details: "145, 104228", doi: "10.1016/j.system.2026.104228" },
     { id: "vaill", year: 2026, j: "ILLT", pos: [0.72, -0.62], role: "first",
       authors: "<b>Sun, L.</b>, Cheung, W. M., &amp; Lin, C.-H.*",
       title: "Studying the use of and motivations for vlog-assisted informal language learning (VAILL): Questionnaire development and validation",
@@ -72,7 +80,7 @@ window.SITE = {
     { id: "jcal244", year: 2026, j: "JCAL", pos: [0.5, -0.4], ai: true, role: "co",
       authors: "Wang, C., <b>Sun, L.</b>, Yan, J., &amp; Zou, B.*",
       title: "Disciplinary and educational level differences in generative AI-mediated informal digital learning of English (AI-IDLE): A qualitative epistemic network analysis",
-      details: "42(3), e70244", doi: "10.1111/jcal.70244" },
+      details: "42(3), e70244", doi: "10.1002/jcal.70244" },
     { id: "ji", year: 2026, j: "JI", pos: [0.82, -0.28], ai: true, role: "co",
       authors: "Wang, C., <b>Sun, L.</b>, Zou, B.*, &amp; Zhang, Y.*",
       title: "Beyond linear growth: Adaptive human intelligence, emotional dynamics, and willingness to write in artificial intelligence-mediated informal digital learning of English (AI-IDLE)",
